@@ -118,7 +118,7 @@ if llm:
             continue
         try:
             respuesta = llm.preguntar(
-                "Responde únicamente con la palabra: OK", proveedor=nombre, temperatura=0, intentos=1
+                "Responde únicamente con la palabra: OK", proveedor=nombre, temperatura=0, intentos=2
             )
         except RuntimeError as e:
             if "Falta" in str(e):

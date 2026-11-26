@@ -143,7 +143,8 @@ def conversar(
         return r.choices[0].message
     raise RuntimeError(
         f"{nombre} no respondió después de {intentos} intento(s) "
-        f"({type(ultimo_error).__name__}). Prueba otro proveedor cambiando LLM_PROVEEDOR en tu .env."
+        f"({type(ultimo_error).__name__}). Si se repite, puede que el modelo '{modelo}' ya no exista: "
+        f"revisa con  python llm.py --modelos --proveedor {nombre}  o prueba otro proveedor."
     ) from ultimo_error
 
 
@@ -168,7 +169,8 @@ def preguntar(
 def listar_modelos(proveedor: str | None = None) -> list[str]:
     """Los modelos que ofrece el proveedor HOY (útil cuando uno deja de existir)."""
     cliente, _, _ = config(proveedor)
-    return sorted(m.id for m in cliente.models.list())
+    # Gemini devuelve los nombres como "models/gemini-...": se quita el prefijo para usarlos directo.
+    return sorted(m.id.removeprefix("models/") for m in cliente.models.list())
 
 
 def limpiar(texto: str) -> str:
