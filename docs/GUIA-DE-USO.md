@@ -288,6 +288,7 @@ Un ❌ en un caso de seguridad es justo lo que deben corregir antes del demo.
 |---|---|
 | **¿Y si no programo?** | Siguen el mismo orden, pero cada práctica la hacen como flujo en n8n (`docs/RUTA-SIN-CODIGO.md`). El flujo exportado va en la carpeta `n8n/` de su repo. |
 | **¿Se me acabó la cuota gratuita?** | Cambian `LLM_PROVEEDOR` en `.env` a su proveedor de respaldo u `ollama`. No se cambia ninguna línea de código. |
+| **Error 404: «el modelo no existe»** | Los proveedores retiran modelos seguido. Corre `python llm.py --modelos --proveedor groq` (o el tuyo), elige uno de la lista y ponlo en tu `.env` como `GROQ_MODELO=...`. No se toca el código. |
 | **¿Subí mi `.env` por error?** | Revocan la clave **ese mismo día** en el sitio del proveedor y crean una nueva. Borrar el archivo no basta: ya quedó en el historial. |
 | **¿Cómo trabaja un equipo?** | Uno crea el repo del proyecto y agrega a los demás como colaboradores. Cada quien conserva su repo individual con sus prácticas. |
 | **Mi laptop no aguanta.** | GitHub Codespaces: **Code → Codespaces → Create codespace**. Todo se instala solo. Ahí se usa un proveedor en la nube, no Ollama. |

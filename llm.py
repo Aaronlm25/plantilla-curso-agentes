@@ -36,7 +36,7 @@ PROVEEDORES = {
     "groq": {
         "base_url": "https://api.groq.com/openai/v1",
         "clave": "GROQ_API_KEY",
-        "modelo": "llama-3.3-70b-versatile",
+        "modelo": "openai/gpt-oss-20b",
     },
     "github": {
         "base_url": "https://models.github.ai/inference",
@@ -102,6 +102,7 @@ def conversar(
         # Pide JSON válido. Ojo: algunos modelos exigen que la palabra "JSON" aparezca en el prompt.
         extra["response_format"] = {"type": "json_object"}
 
+    ultimo_error: Exception | None = None
     for intento in range(intentos):
         inicio = time.time()
         try:
@@ -109,10 +110,18 @@ def conversar(
                 model=modelo, messages=mensajes, temperature=temperatura, **extra
             )
         except (RateLimitError, APIConnectionError, APITimeoutError) as e:
+            ultimo_error = e
             _esperar(intento, intentos, e)
             continue
         except APIStatusError as e:
+            if e.status_code == 404:
+                raise RuntimeError(
+                    f"El modelo '{modelo}' no existe en {nombre} (los proveedores retiran modelos seguido). "
+                    f"Mira los disponibles con:  python llm.py --modelos --proveedor {nombre}  "
+                    f"y pon uno en tu .env como {nombre.upper()}_MODELO=..."
+                ) from e
             if e.status_code >= 500:
+                ultimo_error = e
                 _esperar(intento, intentos, e)
                 continue
             raise
@@ -126,9 +135,9 @@ def conversar(
         })
         return r.choices[0].message
     raise RuntimeError(
-        f"{nombre} no respondió después de {intentos} intentos. "
-        "Prueba otro proveedor cambiando LLM_PROVEEDOR en tu .env."
-    )
+        f"{nombre} no respondió después de {intentos} intento(s) "
+        f"({type(ultimo_error).__name__}). Prueba otro proveedor cambiando LLM_PROVEEDOR en tu .env."
+    ) from ultimo_error
 
 
 def preguntar(
@@ -138,14 +147,21 @@ def preguntar(
     proveedor: str | None = None,
     temperatura: float = 0.7,
     json: bool = False,
+    intentos: int = 4,
 ) -> str:
     """Pregunta algo y devuelve solo el texto de la respuesta."""
     mensajes = []
     if sistema:
         mensajes.append({"role": "system", "content": sistema})
     mensajes.append({"role": "user", "content": prompt})
-    msg = conversar(mensajes, proveedor=proveedor, temperatura=temperatura, json=json)
+    msg = conversar(mensajes, proveedor=proveedor, temperatura=temperatura, json=json, intentos=intentos)
     return limpiar(msg.content or "")
+
+
+def listar_modelos(proveedor: str | None = None) -> list[str]:
+    """Los modelos que ofrece el proveedor HOY (útil cuando uno deja de existir)."""
+    cliente, _, _ = config(proveedor)
+    return sorted(m.id for m in cliente.models.list())
 
 
 def limpiar(texto: str) -> str:
@@ -173,10 +189,16 @@ def _esperar(intento: int, intentos: int, error: Exception) -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Pregúntale algo a un modelo.")
-    ap.add_argument("prompt", help="Lo que le quieres preguntar")
+    ap.add_argument("prompt", nargs="?", help="Lo que le quieres preguntar")
     ap.add_argument("--proveedor", help=f"Uno de: {', '.join(PROVEEDORES)} (por defecto, el de tu .env)")
     ap.add_argument("--temperatura", type=float, default=0.7)
     ap.add_argument("--sistema", help="Instrucciones de sistema (rol, reglas, formato)")
+    ap.add_argument("--modelos", action="store_true", help="Lista los modelos disponibles del proveedor")
     args = ap.parse_args()
+    if args.modelos:
+        print("\n".join(listar_modelos(args.proveedor)))
+        sys.exit()
+    if not args.prompt:
+        ap.error("escribe una pregunta entre comillas, o usa --modelos")
     print(preguntar(args.prompt, sistema=args.sistema, proveedor=args.proveedor, temperatura=args.temperatura))
     print(f"\n[uso] {resumen_uso()}", file=sys.stderr)

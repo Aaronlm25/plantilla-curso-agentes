@@ -56,7 +56,8 @@ for modulo, paquete in [("openai", "openai"), ("dotenv", "python-dotenv"), ("pyd
 
 print("\n3. Git")
 if not shutil.which("git"):
-    mal("Git no está instalado")
+    mal("Git no está instalado o no está en el PATH. Linux/WSL: sudo apt install git · "
+        "macOS: xcode-select --install · Windows: usa WSL2 o instala desde git-scm.com")
 else:
     for campo in ("user.name", "user.email"):
         codigo, valor = git("config", campo)
@@ -85,11 +86,27 @@ except Exception as e:  # noqa: BLE001
     mal(f"No se pudo importar llm.py: {e}")
     llm = None
 
+def ollama_corriendo() -> bool:
+    """Revisa en 2 s si Ollama responde, para no esperar reintentos si no está instalado."""
+    import urllib.request
+    url = os.getenv("OLLAMA_URL", llm.PROVEEDORES["ollama"]["base_url"]).rstrip("/") + "/models"
+    try:
+        urllib.request.urlopen(url, timeout=2)
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
 funcionan = []
 if llm:
     for nombre in llm.PROVEEDORES:
+        if nombre == "ollama" and not ollama_corriendo():
+            print("  ·  ollama: no está corriendo o no está instalado (se omite). Inícialo con: ollama serve")
+            continue
         try:
-            respuesta = llm.preguntar("Responde únicamente con la palabra: OK", proveedor=nombre, temperatura=0)
+            respuesta = llm.preguntar(
+                "Responde únicamente con la palabra: OK", proveedor=nombre, temperatura=0, intentos=1
+            )
         except RuntimeError as e:
             if "Falta" in str(e):
                 print(f"  ·  {nombre}: sin clave en .env (se omite)")
@@ -98,10 +115,8 @@ if llm:
             continue
         except Exception as e:  # noqa: BLE001
             texto = str(e).splitlines()[0][:150]
-            if nombre == "ollama" and "Connection" in type(e).__name__ + texto:
-                print("  ·  ollama: no está corriendo (se omite). Inícialo con: ollama serve")
-            else:
-                mal(f"{nombre}: {type(e).__name__}: {texto}")
+            pista = " → revisa que la clave esté completa y vigente" if "401" in texto or "403" in texto else ""
+            mal(f"{nombre}: {type(e).__name__}: {texto}{pista}")
             continue
         seg = llm.USO[-1]["segundos"] if llm.USO else "?"
         ok(f"{nombre} ({llm.config(nombre)[1]}) respondió «{respuesta[:30]}» en {seg} s")
