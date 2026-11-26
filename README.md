@@ -76,6 +76,8 @@ En la semana 2 instala lo demás: `pip install -r requirements-semana2.txt`.
 | Jue 21 | Evaluación y despliegue | [P9](practicas/p09-evals-despliegue.md) |
 | Vie 22 | Portafolio y demo day | [P10](practicas/p10-portafolio.md) · **[Proyecto final](proyectos/final.md)** |
 
+**¿Primera vez? Lee la [guía de uso del repo](docs/GUIA-DE-USO.md)**: cómo se usa paso a paso, con ejemplos.
+
 Las prácticas se entregan el mismo día a las 23:59 → [docs/COMO-ENTREGAR.md](docs/COMO-ENTREGAR.md).
 ¿No programas? → [docs/RUTA-SIN-CODIGO.md](docs/RUTA-SIN-CODIGO.md).
 
