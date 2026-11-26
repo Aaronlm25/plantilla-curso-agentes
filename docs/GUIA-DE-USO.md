@@ -108,7 +108,7 @@ plantilla-curso-agentes/
    ```
    Cada ❌ dice exactamente qué hacer. **Meta de la sesión 0: que termine en `✅ Todo listo para el curso.`**
 
-### Paso 2 — Cada día: el mismo ciclo de 6 pasos
+### Paso 2 — Cada día: el mismo ciclo de 7 pasos
 
 ```
  1. Lee el enunciado      practicas/p0X-*.md
@@ -116,7 +116,8 @@ plantilla-curso-agentes/
  3. Complétalo            en clase el instructor resuelve el primero
  4. Pruébalo              python enrutador.py
  5. Revisa «Hecho si»     la lista del enunciado
- 6. Entrega               commit + push + enlace en #entregas (23:59)
+ 6. Anota resultados     plantilla del final del enunciado → README o entregas/
+ 7. Entrega               commit + push + enlace en #entregas (23:59)
 ```
 
 #### Ejemplo completo con la práctica 2 (enrutador de correos)
@@ -163,7 +164,9 @@ Aciertos: 9/10  (meta: 8 o más)
 ```
 El ❌ es material de clase: «¿qué le agregarías al prompt para que c03 salga bien?». El estudiante mejora el prompt, vuelve a medir y anota en su README qué cambió.
 
-**d) Entrega:**
+**d) Anota sus resultados** con la plantilla que viene al final de `practicas/p02-extractor-enrutador.md`: en su `README.md`, bajo `# Mis prácticas`, o en un archivo `entregas/P2.md`, `.txt` o `.pdf`.
+
+**e) Entrega:**
 ```bash
 git add .
 git commit -m "P2: extractor de vacantes y enrutador de correos (9/10)"
@@ -171,7 +174,7 @@ git push
 ```
 Y en `#entregas`:
 ```
-P2 — Ana Torres — https://github.com/anatorres/agentes-ia-ana/commit/3f2a9c1
+P2 — Ana Torres — https://github.com/anatorres/agentes-ia-ana/commit/3f2a9c1 — respuestas en README
 ```
 
 ### Paso 3 — Miércoles 13: eligen proyecto

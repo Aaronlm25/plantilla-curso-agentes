@@ -26,3 +26,61 @@
 - [ ] `.env` **no** aparece en GitHub.
 
 **Ruta sin código:** instala n8n (`npx n8n`), crea un flujo «Manual trigger → nodo de LLM» con tu clave gratuita y haz el mismo experimento.
+
+
+---
+
+## 📍 Dónde poner tus resultados
+
+El **código** va en sus archivos (`llm.py ya está listo; en esta práctica no escribes código`). Tus **resultados y explicaciones** van en **una** de estas dos opciones (de preferencia, la misma en todo el curso):
+
+- **A. En tu `README.md` (recomendada):** al final, bajo el título `# Mis prácticas`, copia la plantilla de abajo y llena los espacios `____`. Así todo queda visible en GitHub y después te sirve para tu portafolio.
+- **B. En un archivo aparte dentro de la carpeta `entregas/`:** `entregas/P1.md`, `entregas/P1.txt` o `entregas/P1.pdf` (si lo escribes en Word o Google Docs, expórtalo a PDF). Debe tener **lo mismo** que la plantilla.
+
+Antes de entregar:
+- Revisa con `git status` que tu archivo de respuestas se vaya a subir (`git add README.md` o `git add entregas/P1.pdf`).
+- En `#entregas` di dónde están: `P1 — <tu nombre> — <enlace al commit> — respuestas en README` (o `en entregas/P1.pdf`).
+
+### Plantilla para llenar
+
+````markdown
+## P1 — Entorno y primera llamada
+
+### Cómo funciona `llm.py` (con tus palabras, 1–2 líneas cada una)
+- `config()`: ____
+- `conversar()`: ____
+- `preguntar()`: ____
+
+### Experimento de temperatura
+Prompt usado: "____"
+
+**Temperatura 0 (5 respuestas):**
+```
+1. ____
+2. ____
+3. ____
+4. ____
+5. ____
+```
+
+**Temperatura 1 (5 respuestas):**
+```
+1. ____
+2. ____
+3. ____
+4. ____
+5. ____
+```
+
+**Qué observé (2–3 líneas):** ____
+
+### Comparación de proveedores
+Pregunta: "____" (temperatura 0)
+
+| Proveedor | Modelo | Segundos | Tokens de salida | ¿Respetó lo pedido? | ¿Correcta? |
+|---|---|---|---|---|---|
+| ____ | ____ | ____ | ____ | ____ | ____ |
+| ____ | ____ | ____ | ____ | ____ | ____ |
+
+**Conclusión:** mi proveedor principal será ____ y el de respaldo ____, porque ____.
+````
