@@ -1,9 +1,0 @@
-# Semana 2 (instala con: pip install -r requirements-semana2.txt)
-# En Linux o WSL sin tarjeta gráfica, instala ANTES la versión ligera de torch (evita bajar varios GB de CUDA):
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu
--r requirements.txt
-mcp[cli]>=2.0,<3     # P7: servidor MCP + inspector (mcp dev)
-sentence-transformers  # P8: embeddings locales para RAG (descarga ~1-2 GB la primera vez)
-numpy
-gradio>=4.0            # P9: interfaz web
-smolagents             # S8: demostración del mismo agente con un SDK

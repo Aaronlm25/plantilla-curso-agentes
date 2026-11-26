@@ -1,6 +1,0 @@
-Programa de Servicio Social — Unidad de Cómputo (dependencia ficticia)
-Buscamos estudiantes de Computación, Sistemas o afines para apoyar en: documentación de procesos,
-automatización de reportes y atención a usuarios. Modalidad híbrida, 4 horas diarias, 6 meses.
-Se otorga apoyo económico de $3,000 MXN mensuales.
-Requisitos: 70% de créditos, conocimientos básicos de Python o JavaScript, disposición para aprender.
-Informes: serviciosocial@computo.example.org

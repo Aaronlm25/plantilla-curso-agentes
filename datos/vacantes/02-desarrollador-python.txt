@@ -1,5 +1,0 @@
-¡Únete a Nubecita Software (empresa ficticia)! Buscamos Desarrollador(a) Python Backend.
-100% remoto desde México. Pago competitivo según experiencia.
-Lo que necesitas: 1+ año con Python, Django o FastAPI, PostgreSQL, Git, pruebas automatizadas con pytest.
-Suma puntos: Docker, AWS, experiencia integrando APIs de modelos de lenguaje.
-Postúlate en nuestro portal: https://nubecita.example.com/empleos/backend-python
