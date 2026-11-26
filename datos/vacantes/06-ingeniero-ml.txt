@@ -1,0 +1,8 @@
+Senior Machine Learning Engineer — Vértice AI (empresa ficticia)
+Remote (LATAM). Salary: USD 5,000–7,000/month.
+Requirements:
+- 5+ years building ML systems in production
+- Python, PyTorch, MLOps (Kubernetes, CI/CD)
+- Experience with LLM fine-tuning and evaluation
+- Fluent English (C1)
+Apply: https://vertice.example.com/careers/senior-ml

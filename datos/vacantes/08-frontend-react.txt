@@ -1,0 +1,5 @@
+Frontend Developer (React) — Tienda Kolibri (empresa ficticia)
+Monterrey o remoto. Sueldo a tratar.
+Necesitamos: React, TypeScript, CSS moderno, consumo de APIs REST, Git.
+Deseable: Next.js, pruebas con Jest, diseño accesible.
+Mándanos tu portafolio y GitHub a devs@kolibri.example.com

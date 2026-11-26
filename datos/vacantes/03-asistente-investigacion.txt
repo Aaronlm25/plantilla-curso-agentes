@@ -1,0 +1,6 @@
+Convocatoria: Asistente de Investigación — Laboratorio de Biología Celular, Instituto de Investigación (institución ficticia)
+Lugar: Ciudad Universitaria, presencial, medio tiempo.
+Apoyo económico: $9,000 MXN mensuales.
+Perfil: egresada(o) de Biología, Química o afines. Experiencia en cultivo celular y microscopía.
+Se valorará manejo de Python o R para análisis de imágenes y datos.
+Interesados enviar CV y carta de motivos a convocatorias@instituto.example.org antes del 15 de febrero.

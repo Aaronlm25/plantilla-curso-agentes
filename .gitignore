@@ -1,0 +1,19 @@
+# Secretos: NUNCA se suben
+.env
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datos generados
+datos/registro.db
+evals/resultados.md
+.gradio/
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store

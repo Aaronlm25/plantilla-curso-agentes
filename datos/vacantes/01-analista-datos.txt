@@ -1,0 +1,12 @@
+Analista de Datos Jr. — Grupo Datamex (empresa ficticia)
+Modalidad: híbrido (CDMX, 3 días en oficina)
+Sueldo: $18,000 a $22,000 MXN mensuales
+
+Buscamos analista de datos para apoyar al equipo de inteligencia de negocio.
+Requisitos:
+- Licenciatura en áreas cuantitativas (concluida o último semestre)
+- Python (pandas) o R
+- SQL intermedio
+- Excel avanzado
+- Deseable: Power BI o Tableau
+Envía tu CV a talento@datamex.example.com con el asunto "Analista Jr".
