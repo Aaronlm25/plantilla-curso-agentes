@@ -1,4 +1,9 @@
-# Propuesta de proyecto final (entrega: lunes 18)
+# Propuesta de proyecto final (entrega: miércoles 13, 23:59)
+
+Elige del [menú](../../proyectos/menu.md) o propón uno propio que cumpla los requisitos.
+
+- **Proyecto del menú** (o «propio»):
+- **Segunda opción** (por si ya hay 3 equipos en la primera):
 
 - **Nombre:**
 - **Equipo** (hasta 3):

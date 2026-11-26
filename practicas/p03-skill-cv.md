@@ -16,4 +16,4 @@
 - [ ] Con los 3 perfiles produce CV coherentes que respetan la plantilla.
 - [ ] Al adaptarlo a una vacante, resalta lo que pide la vacante **sin inventar**.
 
-> Si tu proyecto no es de empleo, igual haz esta skill (la usarás en la práctica), pero empieza a pensar en la skill de tu tema.
+> **Hoy eliges proyecto:** revisa el [menú](../proyectos/menu.md) y entrega tu propuesta (`docs/plantillas/PROPUESTA-PROYECTO.md`) a las 23:59. Esta skill del CV la hacen todos; la skill de tu proyecto es parte del Proyecto S1.

@@ -55,7 +55,7 @@ python llm.py "Explícame qué es un token en una frase" --proveedor ollama
 | `app.py` | P9 | 🛠️ Conectas tu agente |
 | `datos/` | Todas | CV, vacantes y correos **ficticios** para practicar |
 | `practicas/` | — | Enunciado de cada práctica |
-| `proyectos/` | — | Proyecto de la semana 1 y proyecto final |
+| `proyectos/` | — | [Menú de proyectos](proyectos/menu.md), proyecto de la semana 1 y proyecto final |
 | `docs/` | — | Cómo entregar, ruta sin código y plantillas |
 
 En la semana 2 instala lo demás: `pip install -r requirements-semana2.txt`.
@@ -66,13 +66,13 @@ En la semana 2 instala lo demás: `pip install -r requirements-semana2.txt`.
 |---|---|---|
 | Lun 11 | LLM, entorno y primera llamada | [P1](practicas/p01-entorno.md) |
 | Mar 12 | Instrucciones, JSON y patrones | [P2](practicas/p02-extractor-enrutador.md) |
-| Mié 13 | Qué es una skill | [P3](practicas/p03-skill-cv.md) |
+| Mié 13 | Qué es una skill · **eliges proyecto del [menú](proyectos/menu.md)** | [P3](practicas/p03-skill-cv.md) + propuesta |
 | Jue 14 | Divulgación progresiva y skills con código | [P4](practicas/p04-skills-runner.md) |
 | Vie 15 | Pruebas, versiones y privacidad | [P5](practicas/p05-pruebas-privacidad.md) |
 | **Lun 18, 9:00** | **Entrega del [Proyecto S1](proyectos/semana-1.md)** | |
 | Lun 18 | Herramientas y ciclo del agente | [P6](practicas/p06-agente.md) |
 | Mar 19 | Model Context Protocol | [P7](practicas/p07-mcp.md) |
-| Mié 20 | Memoria, RAG y riesgos | [P8](practicas/p08-rag-seguridad.md) |
+| Mié 20 | Memoria, RAG y riesgos · **revisión de mitad de semana** | [P8](practicas/p08-rag-seguridad.md) |
 | Jue 21 | Evaluación y despliegue | [P9](practicas/p09-evals-despliegue.md) |
 | Vie 22 | Portafolio y demo day | [P10](practicas/p10-portafolio.md) · **[Proyecto final](proyectos/final.md)** |
 
