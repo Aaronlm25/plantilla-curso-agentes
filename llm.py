@@ -38,7 +38,7 @@ PROVEEDORES = {
     "gemini": {
         "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
         "clave": "GEMINI_API_KEY",
-        "modelo": "gemini-2.5-flash",
+        "modelo": "gemini-3.5-flash",
     },
     "groq": {
         "base_url": "https://api.groq.com/openai/v1",
