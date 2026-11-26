@@ -291,5 +291,6 @@ Un ❌ en un caso de seguridad es justo lo que deben corregir antes del demo.
 | **Error 404: «el modelo no existe»** | Los proveedores retiran modelos seguido. Corre `python llm.py --modelos --proveedor groq` (o el tuyo), elige uno de la lista y ponlo en tu `.env` como `GROQ_MODELO=...`. No se toca el código. |
 | **¿Subí mi `.env` por error?** | Revocan la clave **ese mismo día** en el sitio del proveedor y crean una nueva. Borrar el archivo no basta: ya quedó en el historial. |
 | **¿Cómo trabaja un equipo?** | Uno crea el repo del proyecto y agrega a los demás como colaboradores. Cada quien conserva su repo individual con sus prácticas. |
+| **Estoy en Windows.** | Lo recomendado es WSL2 (en PowerShell como administrador: `wsl --install`, reiniciar y trabajar en la terminal de Ubuntu) o Codespaces. Si no puedes, sigue la sección «Windows sin WSL» del README: el código funciona igual y solo cambian algunos comandos de la terminal. |
 | **Mi laptop no aguanta.** | GitHub Codespaces: **Code → Codespaces → Create codespace**. Todo se instala solo. Ahí se usa un proveedor en la nube, no Ollama. |
 | **¿Puedo usar mis datos reales?** | Solo con Ollama (local) o después de pasarlos por `anonimizar.py`. Para practicar están los datos ficticios de `datos/`. |

@@ -25,6 +25,13 @@ from openai import APIConnectionError, APIStatusError, APITimeoutError, OpenAI, 
 
 load_dotenv()
 
+# En Windows la consola puede no usar UTF-8: sin esto, los emojis y acentos pueden fallar.
+for _flujo in (sys.stdout, sys.stderr):
+    try:
+        _flujo.reconfigure(encoding="utf-8")
+    except (AttributeError, ValueError):
+        pass
+
 # Modelos por defecto. Si un nombre deja de existir, cámbialo en tu .env
 # con <PROVEEDOR>_MODELO (por ejemplo GROQ_MODELO=...), no aquí.
 PROVEEDORES = {

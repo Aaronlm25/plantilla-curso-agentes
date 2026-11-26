@@ -24,6 +24,16 @@ cp .env.example .env        # abre .env y pega tus claves
 python verificar_entorno.py # debe terminar en ✅
 ```
 
+**Windows sin WSL (solo si no puedes instalar WSL2 ni usar Codespaces).** Instala [Python](https://www.python.org/downloads/) (marca «Add python.exe to PATH») y [Git for Windows](https://git-scm.com/download/win). Luego, en PowerShell:
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1      # si marca error de permisos: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+pip install -r requirements.txt
+copy .env.example .env
+python verificar_entorno.py
+```
+Los comandos `python ...` de las prácticas son iguales. Solo cambian los de la terminal (`cp` → `copy`, `source` → `Activate.ps1`, los ciclos `for`).
+
 **¿Problemas con tu laptop?** Usa GitHub Codespaces: botón verde **Code → Codespaces → Create codespace**. Se instala todo solo; después pega tus claves en `.env`. En Codespaces usa un proveedor en la nube, no Ollama.
 
 **Ollama (modelo local, opcional pero recomendado):** instálalo desde ollama.com y descarga el modelo **antes** de clase:

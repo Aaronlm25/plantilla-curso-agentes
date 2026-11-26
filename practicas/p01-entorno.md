@@ -11,6 +11,10 @@
    for i in 1 2 3 4 5; do python llm.py "Inventa un nombre para una cafetería" --temperatura 0; done
    for i in 1 2 3 4 5; do python llm.py "Inventa un nombre para una cafetería" --temperatura 1; done
    ```
+   En Windows PowerShell:
+   ```powershell
+   1..5 | ForEach-Object { python llm.py "Inventa un nombre para una cafetería" --temperatura 0 }
+   ```
    Pega los resultados en tu README (sección «Experimento de temperatura») y explica la diferencia en 2 o 3 líneas.
 5. Repite una pregunta con la nube y con Ollama (o con tu segundo proveedor) y compara la calidad y el tiempo.
 

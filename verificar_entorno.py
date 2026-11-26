@@ -12,6 +12,13 @@ import subprocess
 import sys
 from pathlib import Path
 
+# En Windows la consola puede no usar UTF-8: sin esto, los emojis y acentos pueden fallar.
+for _flujo in (sys.stdout, sys.stderr):
+    try:
+        _flujo.reconfigure(encoding="utf-8")
+    except (AttributeError, ValueError):
+        pass
+
 RAIZ = Path(__file__).parent
 problemas = 0
 
@@ -41,10 +48,15 @@ if v >= (3, 10):
     ok(f"Python {v.major}.{v.minor}")
 else:
     mal(f"Python {v.major}.{v.minor}: necesitas 3.10 o más nuevo")
+if sys.platform == "win32":
+    aviso("Estás en Windows sin WSL. El curso usa la terminal de Linux: instala WSL2 "
+          "(PowerShell como administrador: wsl --install) o usa Codespaces. "
+          "Si no puedes, sigue la sección «Windows sin WSL» del README.")
 if sys.prefix != sys.base_prefix or os.getenv("CODESPACES") or os.getenv("REMOTE_CONTAINERS"):
     ok("Entorno virtual o contenedor activo")
 else:
-    aviso("No estás en un entorno virtual. Actívalo con: source .venv/bin/activate")
+    aviso("No estás en un entorno virtual. Actívalo con: source .venv/bin/activate "
+          "(Windows PowerShell: .venv\\Scripts\\Activate.ps1)")
 
 print("\n2. Librerías")
 for modulo, paquete in [("openai", "openai"), ("dotenv", "python-dotenv"), ("pydantic", "pydantic"), ("yaml", "pyyaml")]:
@@ -57,7 +69,8 @@ for modulo, paquete in [("openai", "openai"), ("dotenv", "python-dotenv"), ("pyd
 print("\n3. Git")
 if not shutil.which("git"):
     mal("Git no está instalado o no está en el PATH. Linux/WSL: sudo apt install git · "
-        "macOS: xcode-select --install · Windows: usa WSL2 o instala desde git-scm.com")
+        "macOS: xcode-select --install · Windows: instala «Git for Windows» desde git-scm.com "
+        "y abre una terminal NUEVA")
 else:
     for campo in ("user.name", "user.email"):
         codigo, valor = git("config", campo)
