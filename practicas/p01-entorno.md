@@ -8,14 +8,15 @@
 3. Lee `llm.py` completo y anota en tu README, en tus palabras, qué hacen `config()`, `conversar()` y `preguntar()`.
 4. **Experimento de temperatura:**
    ```bash
-   for i in 1 2 3 4 5; do python llm.py "Inventa un nombre para una cafetería" --temperatura 0; done
-   for i in 1 2 3 4 5; do python llm.py "Inventa un nombre para una cafetería" --temperatura 1; done
+   for i in 1 2 3 4 5; do python llm.py "Responde SOLO con un nombre para una cafetería, sin explicación" --temperatura 0; done
+   for i in 1 2 3 4 5; do python llm.py "Responde SOLO con un nombre para una cafetería, sin explicación" --temperatura 1; done
    ```
    En Windows PowerShell:
    ```powershell
-   1..5 | ForEach-Object { python llm.py "Inventa un nombre para una cafetería" --temperatura 0 }
+   1..5 | ForEach-Object { python llm.py "Responde SOLO con un nombre para una cafetería, sin explicación" --temperatura 0 }
    ```
-   Pega los resultados en tu README (sección «Experimento de temperatura») y explica la diferencia en 2 o 3 líneas.
+   Pega los resultados en tu README (sección «Experimento de temperatura») **dentro de un bloque de código** (entre tres comillas invertidas ```), para que no rompan el formato. Explica la diferencia en 2 o 3 líneas.
+   Pista: la temperatura no cambia la velocidad ni el costo. ¿Qué cambia entre las 5 respuestas de cada grupo?
 5. Repite una pregunta con la nube y con Ollama (o con tu segundo proveedor) y compara la calidad y el tiempo.
 
 ## Hecho si
