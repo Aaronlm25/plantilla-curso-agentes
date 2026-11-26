@@ -1,5 +1,7 @@
 # Propuesta de proyecto final (entrega: miércoles 13, 23:59)
 
+Escríbela en Word o Google Docs, guárdala como `entregas/PROPUESTA.pdf` y entrega en Classroom el enlace al commit.
+
 Elige del [menú](../../proyectos/menu.md) o propón uno propio que cumpla los requisitos.
 
 - **Proyecto del menú** (o «propio»):

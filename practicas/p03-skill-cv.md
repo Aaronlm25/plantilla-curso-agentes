@@ -21,18 +21,35 @@
 
 ---
 
-## 📍 Dónde poner tus resultados
+## 📍 Cómo entregar esta práctica (Classroom)
 
-El **código** va en sus archivos (`skills/cv-profesional/SKILL.md y skills/cv-profesional/assets/plantilla.md`). Tus **resultados y explicaciones** van en **una** de estas dos opciones (de preferencia, la misma en todo el curso):
+1. **Código** → en sus archivos (`skills/cv-profesional/SKILL.md` y `skills/cv-profesional/assets/plantilla.md`).
+2. **Reporte de resultados** → `entregas/P3.pdf` (o `entregas/P3.docx`). Escríbelo en Word o Google Docs con el contenido de abajo y descárgalo como PDF (*Archivo → Descargar → PDF*).
+3. **Súbelo a GitHub** de una de estas dos formas:
+   - **A. Con un commit (recomendada):**
+     ```bash
+     git add .
+     git commit -m "P3: <qué hiciste>"
+     git push
+     git log -1 --format="https://github.com/<usuario>/<repo>/commit/%H"   # imprime tu enlace
+     ```
+   - **B. En una rama de la práctica:**
+     ```bash
+     git checkout -b p3
+     git add .
+     git commit -m "P3: <qué hiciste>"
+     git push -u origin p3
+     git checkout main
+     git merge p3
+     git push            # así la siguiente práctica parte de lo que ya hiciste
+     ```
+     Tu enlace: `https://github.com/<usuario>/<repo>/tree/p3`
+4. **En Classroom**, en la tarea de la P3: pega el enlace (al commit o a la rama) y presiona **Entregar** antes de las 23:59.
 
-- **A. En tu `README.md` (recomendada):** al final, bajo el título `# Mis prácticas`, copia la plantilla de abajo y llena los espacios `____`. Así todo queda visible en GitHub y después te sirve para tu portafolio.
-- **B. En un archivo aparte dentro de la carpeta `entregas/`:** `entregas/P3.md`, `entregas/P3.txt` o `entregas/P3.pdf` (si lo escribes en Word o Google Docs, expórtalo a PDF). Debe tener **lo mismo** que la plantilla.
+Antes del push, revisa con `git status` que aparezca `entregas/P3.pdf` y que **no** aparezca `.env`.
 
-Antes de entregar:
-- Revisa con `git status` que tu archivo de respuestas se vaya a subir (`git add README.md` o `git add entregas/P3.pdf`).
-- En `#entregas` di dónde están: `P3 — <tu nombre> — <enlace al commit> — respuestas en README` (o `en entregas/P3.pdf`).
-
-### Plantilla para llenar
+### Contenido del reporte (`entregas/P3.pdf`)
+Tu documento debe tener estos puntos, con los espacios `____` llenos:
 
 ````markdown
 ## P3 — Skill `cv-profesional`

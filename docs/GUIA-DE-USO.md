@@ -116,8 +116,8 @@ plantilla-curso-agentes/
  3. Complétalo            en clase el instructor resuelve el primero
  4. Pruébalo              python enrutador.py
  5. Revisa «Hecho si»     la lista del enunciado
- 6. Anota resultados     plantilla del final del enunciado → README o entregas/
- 7. Entrega               commit + push + enlace en #entregas (23:59)
+ 6. Escribe tu reporte    entregas/P2.pdf con el contenido del final del enunciado
+ 7. Entrega               commit + push + enlace en Classroom (23:59)
 ```
 
 #### Ejemplo completo con la práctica 2 (enrutador de correos)
@@ -164,22 +164,24 @@ Aciertos: 9/10  (meta: 8 o más)
 ```
 El ❌ es material de clase: «¿qué le agregarías al prompt para que c03 salga bien?». El estudiante mejora el prompt, vuelve a medir y anota en su README qué cambió.
 
-**d) Anota sus resultados** con la plantilla que viene al final de `practicas/p02-extractor-enrutador.md`: en su `README.md`, bajo `# Mis prácticas`, o en un archivo `entregas/P2.md`, `.txt` o `.pdf`.
+**d) Escribe el reporte** `entregas/P2.pdf` con el contenido que viene al final de `practicas/p02-extractor-enrutador.md` (resultados del extractor, aciertos del enrutador, qué cambió en el prompt). Se hace en Word o Google Docs y se descarga como PDF.
 
 **e) Entrega:**
 ```bash
 git add .
 git commit -m "P2: extractor de vacantes y enrutador de correos (9/10)"
 git push
+git log -1 --format="https://github.com/anatorres/agentes-ia-ana/commit/%H"
 ```
-Y en `#entregas`:
+Y en **Classroom**, en la tarea P2, se pega el enlace y se presiona **Entregar**:
 ```
-P2 — Ana Torres — https://github.com/anatorres/agentes-ia-ana/commit/3f2a9c1 — respuestas en README
+https://github.com/anatorres/agentes-ia-ana/commit/3f2a9c1
 ```
+Si prefiere ramas, crea la rama `p2`, la sube, la une a `main` y entrega `https://github.com/anatorres/agentes-ia-ana/tree/p2` (ver `docs/COMO-ENTREGAR.md`).
 
 ### Paso 3 — Miércoles 13: eligen proyecto
 1. Leen `proyectos/menu.md` (18 opciones por perfil y nivel, con sus reglas).
-2. Llenan `docs/plantillas/PROPUESTA-PROYECTO.md` y la entregan a las 23:59.
+2. Escriben su propuesta siguiendo `docs/plantillas/PROPUESTA-PROYECTO.md`, la guardan como `entregas/PROPUESTA.pdf` y entregan en Classroom el enlace al commit (23:59).
 3. El instructor publica la asignación el jueves 14 a las 10:00: aprobado, ajustado o Buscachamba.
 
 **Ejemplo de propuesta llena:**
@@ -229,7 +231,7 @@ git tag proyecto-s1 && git push --tags
 - **P8** `rag.py` + confirmación antes de acciones sensibles + 3 ataques documentados en `SEGURIDAD.md` (empiezan con `datos/vacantes/10-analista-junior-SOSPECHOSA.txt`, que trae instrucciones ocultas).
 
 ### Paso 6 — Miércoles 20: revisión de mitad de semana
-Antes de las 9:00 publican un commit y un video de 1 minuto donde su proyecto funciona de principio a fin. El instructor revisa con semáforo:
+Antes de las 9:00 entregan en Classroom el enlace a un commit y un video de 1 minuto donde su proyecto funciona de principio a fin. El instructor revisa con semáforo:
 
 | 🟢 | 🟡 | 🔴 |
 |---|---|---|
@@ -254,7 +256,7 @@ Un ❌ en un caso de seguridad es justo lo que deben corregir antes del demo.
 ### Paso 8 — Viernes 22: portafolio y demo day
 1. Reescriben el README con `docs/plantillas/README-PORTAFOLIO.md`.
 2. Suben el video de 3 minutos **antes de las 9:00**, por si se cae su conexión en el demo.
-3. `git tag proyecto-final && git push --tags`.
+3. `git tag proyecto-final && git push --tags` y entregan en Classroom el enlace `…/tree/proyecto-final`.
 4. Presentan 5 minutos: 3 de demo y 2 de preguntas.
 
 ---

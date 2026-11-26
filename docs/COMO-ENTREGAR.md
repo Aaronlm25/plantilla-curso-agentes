@@ -1,26 +1,44 @@
-# Cómo entregar
+# Cómo entregar (Classroom + GitHub)
 
-## Dónde van tus respuestas
-- **Código:** en sus archivos (`extractor.py`, `agente.py`, `skills/...`).
-- **Resultados y explicaciones:** elige una opción, de preferencia la misma en todo el curso:
-  - **A (recomendada):** al final de tu `README.md`, bajo `# Mis prácticas`, con una sección por práctica (`## P1 — ...`).
-  - **B:** un archivo por práctica en `entregas/`: `P1.md`, `P1.txt` o `P1.pdf`.
-- Cada enunciado de `practicas/` trae al final una **plantilla para llenar** con lo que debe contener.
+Cada práctica se entrega igual:
 
-## Cómo subirlo
+| Qué | Dónde |
+|---|---|
+| **Código** | En sus archivos del repo (`extractor.py`, `agente.py`, `skills/`...) |
+| **Reporte de resultados** | `entregas/P1.pdf`, `entregas/P2.pdf`... (o `.docx`). El final de cada enunciado dice qué debe contener |
+| **Entrega** | En **Classroom**, en la tarea de la práctica: el **enlace al commit** (o a la rama) |
 
-1. Trabaja, prueba y haz commit con un mensaje claro:
-   ```bash
-   git add .
-   git commit -m "P2: extractor de vacantes y enrutador de correos"
-   git push
-   ```
-2. Copia el enlace a **ese commit** (en GitHub: pestaña *Commits* → el commit → copia la URL).
-3. Pégalo en `#entregas` con el formato: `P2 — <tu nombre> — <enlace> — respuestas en README` (o `en entregas/P2.pdf`).
+## Opción A: con un commit (recomendada)
+```bash
+git status                      # debe aparecer entregas/P2.pdf y NO .env
+git add .
+git commit -m "P2: extractor de vacantes y enrutador de correos (9/10)"
+git push
+git log -1 --format="https://github.com/<usuario>/<repo>/commit/%H"   # imprime tu enlace
+```
+Pega ese enlace en Classroom y presiona **Entregar**.
 
-- **Prácticas:** el mismo día, 23:59.
-- **Proyectos:** con tag: `git tag proyecto-s1 && git push --tags` (o `proyecto-final`), y pega el enlace al tag.
-- No se reciben zips ni archivos por correo.
+## Opción B: con una rama por práctica
+```bash
+git checkout -b p2
+git add .
+git commit -m "P2: extractor de vacantes y enrutador de correos (9/10)"
+git push -u origin p2
+git checkout main
+git merge p2
+git push        # IMPORTANTE: así la siguiente práctica parte de lo que ya hiciste
+```
+Enlace para Classroom: `https://github.com/<usuario>/<repo>/tree/p2`
+
+## Proyectos
+Se marcan con una etiqueta (tag) y en Classroom se entrega el enlace a esa etiqueta:
+```bash
+git tag proyecto-s1 && git push --tags        # o proyecto-final
+```
+Enlace: `https://github.com/<usuario>/<repo>/tree/proyecto-s1`
+
+## Reglas
+- **Prácticas:** el mismo día, 23:59. **Proyectos:** según su enunciado.
+- No se reciben zips ni archivos sueltos en Classroom: solo el enlace a GitHub.
+- Tu repo debe ser **público** (o el instructor debe tener acceso) para que se pueda revisar.
 - El commit del día también cuenta para la **asistencia**.
-
-**Antes de cada push:** `git status` y revisa que **no** aparezca `.env`.

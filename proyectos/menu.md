@@ -3,7 +3,7 @@
 Las prácticas son iguales para todos. El **proyecto final lo eligen ustedes de este menú** (individual o en equipos de hasta 3).
 
 ## Reglas
-1. **Eligen el miércoles 13**: llenen `docs/plantillas/PROPUESTA-PROYECTO.md` y entréguenla a las 23:59 en `#entregas`. La asignación se publica el jueves 14 a las 10:00.
+1. **Eligen el miércoles 13**: escriban su propuesta siguiendo `docs/plantillas/PROPUESTA-PROYECTO.md`, guárdenla como `entregas/PROPUESTA.pdf` y entreguen en Classroom el enlace al commit, a las 23:59. La asignación se publica el jueves 14 a las 10:00.
 2. Máximo **3 equipos por proyecto**, asignados en orden de entrega.
 3. Los proyectos 🔴 son solo para equipos con alguien de perfil de computación.
 4. **Quien no elija se queda con Buscachamba.**

@@ -5,7 +5,7 @@
 
 Es la **versión 2 del proyecto que elegiste del [menú](menu.md)**: tu Proyecto S1 más las prácticas de la semana 2.
 
-**Miércoles 20, 9:00 — revisión de mitad de semana:** publica en `#entregas` un commit y un video de 1 min donde tu proyecto funciona de principio a fin, aunque sea básico.
+**Miércoles 20, 9:00 — revisión de mitad de semana:** entrega en Classroom el enlace a un commit y un video de 1 min donde tu proyecto funciona de principio a fin, aunque sea básico.
 
 
 | Práctica | Cómo debe aparecer |
@@ -36,4 +36,4 @@ Es la **versión 2 del proyecto que elegiste del [menú](menu.md)**: tu Proyecto
 
 ## Demo day (en línea)
 - Sube el video **antes de las 9:00**: si se cae tu conexión, se reproduce el video.
-- Ten la app abierta y la pantalla lista antes de tu turno. El orden se publica en `#entregas`.
+- Ten la app abierta y la pantalla lista antes de tu turno. El orden se publica en Classroom.

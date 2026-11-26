@@ -88,7 +88,7 @@ En la semana 2 instala lo demás: `pip install -r requirements-semana2.txt`.
 
 **¿Primera vez? Lee la [guía de uso del repo](docs/GUIA-DE-USO.md)**: cómo se usa paso a paso, con ejemplos.
 
-Las prácticas se entregan el mismo día a las 23:59 → [docs/COMO-ENTREGAR.md](docs/COMO-ENTREGAR.md).
+Las prácticas se entregan el mismo día a las 23:59 **en Classroom**: tu reporte va en `entregas/P1.pdf`, `P2.pdf`... y en Classroom pegas el enlace al commit → [docs/COMO-ENTREGAR.md](docs/COMO-ENTREGAR.md).
 ¿No programas? → [docs/RUTA-SIN-CODIGO.md](docs/RUTA-SIN-CODIGO.md).
 
 ## 6. Reglas de oro

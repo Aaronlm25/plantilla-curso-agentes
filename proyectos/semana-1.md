@@ -1,6 +1,6 @@
 # Proyecto Semana 1 — versión 1 de tu proyecto
 
-**Entrega:** lunes 18 de enero, 9:00 (enlace al tag `proyecto-s1` en `#entregas`).
+**Entrega:** lunes 18 de enero, 9:00, en Classroom: el enlace al tag `proyecto-s1` (`https://github.com/<usuario>/<repo>/tree/proyecto-s1`). El reporte va en `entregas/PROYECTO-S1.pdf`: qué hace, cómo se corre y cómo usa cada práctica.
 **Vale:** 20 % de la calificación.
 
 Aplica tus 5 prácticas **al proyecto que elegiste del [menú](menu.md)**. Todavía no es un agente (eso es la semana 2): es un asistente de línea de comandos (o un flujo en n8n) con la skill de tu tema funcionando.
