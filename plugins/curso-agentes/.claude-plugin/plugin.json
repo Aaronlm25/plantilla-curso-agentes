@@ -1,0 +1,5 @@
+{
+  "name": "curso-agentes",
+  "version": "0.1.0",
+  "description": "Ayudantes del curso Agentes de IA y Skills (IFC-UNAM): revisar tu entrega antes de subirla, revisar tus skills y entender errores en español sencillo. Solo skills: sin hooks, sin MCP y sin llamadas de red."
+}

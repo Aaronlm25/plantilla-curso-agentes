@@ -1,0 +1,15 @@
+{
+  "name": "curso-agentes",
+  "owner": {
+    "name": "Curso Agentes de IA y Skills (IFC-UNAM)"
+  },
+  "description": "Ayudantes de Claude Code para las prácticas del curso",
+  "plugins": [
+    {
+      "name": "curso-agentes",
+      "source": "./plugins/curso-agentes",
+      "description": "Revisa tu entrega antes de subirla, revisa tus skills y te explica los errores en español sencillo",
+      "category": "education"
+    }
+  ]
+}
